@@ -1,4 +1,15 @@
 <Solution>
-  <Project Path="Day 1/01_HolaMundo_Instruciones_Nivel_superior/01_HolaMundo_Instruciones_Nivel_superior.csproj" />
-  <Project Path="Day 1/02_HolaMundo_Sin_Instrucciones_Nivel_Superior/02_HolaMundo_Sin_Instrucciones_Nivel_Superior.csproj" />
+  <Project Path="Day 2/03_Tipos_de_Datos_String_y_sus_Metodos/03_Tipos_de_Datos_String_y_sus_Metodos.csproj" />
+  <Project Path="Day 2/04_Clase_Console_y_sus_Metodos/04_Clase_Console_y_sus_Metodos.csproj" />
+  <Project Path="Day 2/05_Cambiar_Colores_a_la_Consola_de_Ejecución/05_Cambiar_Colores_a_la_Consola_de_Ejecución.csproj" />
+  <Project Path="Day 2/06_Convenciones_para_Nombres_y_Estandares_de_Programacion/06_Convenciones_para_Nombres_y_Estandares_de_Programacion.csproj" />
+  <Project Path="Day 2/07_Conversiones_de_Datos_Implicitas_e_Explicitas/07_Conversiones_de_Datos_Implicitas_e_Explicitas.csproj" />
+  <Project Path="Day 2/08_Conversion_Parsing_de_String_a_Int/08_Conversion_Parsing_de_String_a_Int.csproj" />
+  <Project Path="Day 2/09_Metodos_de_String/09_Metodos_de_String.csproj" />
+  <Project Path="Day 2/10_Ejercicio_Practico_Metodos_String/10_Ejercicio_Practico_Metodos_String.csproj" />
+  <Project Path="Day 2/11_Ejercicio_Practico_Metodos_String/11_Ejercicio_Practico_Metodos_String.csproj" />
+  <Project Path="Day 2/12_Ejercicio_Practico_Tipos_Datos_y_Variables/12_Ejercicio_Practico_Tipos_Datos_y_Variables.csproj" />
+  <Project Path="Day 2/13_Constantes/13_Constantes.csproj" />
+  <Project Path="Day 2/14_Ejercicio_Practico_Constantes/14_Ejercicio_Practico_Constantes.csproj" />
+  <Project Path="Day 2/15_Ejercicio_Practico_Constantes/15_Ejercicio_Practico_Constantes.csproj" />
 </Solution>
